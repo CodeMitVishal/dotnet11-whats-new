@@ -55,3 +55,6 @@ The deck uses the CodeMitVishal slide template (`slide_kit.py`). Set `SLIDES_TEM
 - [.NET 11 guide on dotnetdevs.io](https://www.dotnetdevs.io/guides/dotnet-11/) (ecosystem summary)
 
 Made by [CodeMitVishal](https://www.youtube.com/@CodeMitVishal).
+
+
+_Last checked: 10 December 2026_
